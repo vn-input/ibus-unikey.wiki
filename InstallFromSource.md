@@ -21,13 +21,11 @@ This instruction is for FreeBSD 12-RELEASE.
 
 Build and install:
 
-    ```
     mkdir build
     cd build
     cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=release -DLIBEXECDIR=/usr/local/lib ..
     make
     sudo make install
-    ```
 
 If you use GNOME, `ibus-unikey` should work once IBus is configured correctly.
 

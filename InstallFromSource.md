@@ -15,6 +15,8 @@
     sudo make install
     ```
 
+3. install input method
+- Go to application 'Language Support' > Choose Install/Remove Languages... > choose your language > click 'Apply'
 #### FreeBSD
 
 This instruction is for FreeBSD 12-RELEASE.
